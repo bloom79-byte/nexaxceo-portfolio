@@ -3,7 +3,7 @@ export default {
   name:"Saleem", brand:"MR DIOR CYBER", sub:"NEXA X TECH", photo:"",
   tagline:"Turning Ideas Into Intelligent Digital Experiences.",
   intro:"I design and build smart bots, modern websites and automation systems that save time and get things done.",
-  about:"I'm Saleem, known as MR DIOR CYBER, the mind behind NEXA X TECH COMMUNITY. I build WhatsApp and Telegram bots, websites and AI-powered automations. I learn by building.",
+  about:"I'm Saleem, known as MR DIOR CYBER, the Person behind NEXA X TECH. I build WhatsApp and Telegram bots, websites and AI-powered automations.  ",
   available:"Available for new projects",
   roles:["Full-Stack Developer","WhatsApp Bot Developer","Telegram Bot Developer","Automation Engineer","AI & Technology Enthusiast","Digital Solutions Creator"],
   stats:[],
@@ -18,7 +18,7 @@ export default {
   journey:[
     ["2024","The First Deployment","I started by deploying a WhatsApp bot on my own private panel for people to use, and learned how things work behind the scenes."],
     ["2025","My First Bot","I studied and customised an existing Telegram bot, which taught me how bots are built. It became NEXA X V1, my first mini bot."],
-    ["2024 to Now","Building NEXA X","I've built NEXA X Bot V1 to V5, QUEEN SASSY AI and 3 websites for myself and my sister. Some people used to call me a 'vibe coder', but I've grown past that. Every developer I know uses AI, and prompting it, understanding it and fixing errors with it takes real skill."],
+    ["2024 to Now","Building NEXA X BOT AND WEB","I've built NEXA X Bot V1 to V5, QUEEN SASSY AI and 3 websites for myself and my sister. Some people used to call me a 'vibe coder', but I've grown past that. Every developer I know uses AI, and prompting it, understanding it and fixing errors with it takes real skill."],
     ["Now","Going Mobile","Learning how to take NEXA X CHAT live on the Play Store and Apple App Store."]],
   contact:{email:"nexaxsupport375@gmail.com",whatsapp:"2347066916202",telegram:"bigleem247",formEndpoint:""},
   socials:{GitHub:"",X:"https://x.com/mrdiorcyber",TikTok:"https://www.tiktok.com/@readthatagain20"}
