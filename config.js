@@ -12,10 +12,10 @@ export default {
   services:[["🌐","Website Development","Fast, responsive sites built around your goals."],["💬","WhatsApp Bot Development","Replies, menus and workflows inside WhatsApp."],["✈️","Telegram Bot Development","Commands, communities and in-chat tools."],["🧩","Web Application Development","Interactive apps with accounts and data."],["🔌","API Integration","Connect your product to other services."],["🧠","AI Integration","Add useful AI features to your workflow."],["⚙️","Automation Systems","Hand repetitive tasks to software."],["🛠️","Website Maintenance","Fixes, updates and improvements."]],
   // status: Completed | In Development | Experimental
   projects:[
-    {name:"NEXA X",status:"In Development",text:"WhatsApp and Telegram automation bot ecosystem.",stack:"Add tech stack",image:"",demo:"",github:""},
+    {name:"NEXA X MD",status:"In Development",text:"WhatsApp and Telegram automation bot ecosystem.",stack:"Add tech stack",image:"",demo:"",github:""},
     {name:"NEXA DEVHUB",status:"In Development",text:"Developer ecosystem and digital tools platform.",stack:"Add tech stack",image:"",demo:"",github:""},
-    {name:"AURA CHAT",status:"In Development",text:"Messaging application project.",stack:"Add tech stack",image:"",demo:"",github:""},
-    {name:"QUEEN SASSY",status:"In Development",text:"Telegram bot and interactive economy system.",stack:"Add tech stack",image:"",demo:"",github:""},
+    {name:"NEXA X CHAT",status:"In Development",text:"Messaging application project.",stack:"Add tech stack",image:"",demo:"",github:""},
+    {name:"QUEEN SASSY AI",status:"In Development",text:"Telegram bot and interactive economy system.",stack:"Add tech stack",image:"",demo:"",github:""},
     {name:"PERSONAL WEB PROJECTS",status:"Experimental",text:"Modern website and digital development projects.",stack:"Add tech stack",image:"",demo:"",github:""}],
   journey:[["Add date","Started coding","Describe how you began."],["Add date","First bot","Describe what it did."],["Add date","NEXA X","Describe this milestone."],["Now","What I'm learning","Add your current focus."]],
   contact:{email:"",whatsapp:"" /* digits with country code */,telegram:"" /* username */,formEndpoint:"" /* https://formspree.io/f/xxxx */},
