@@ -19,12 +19,10 @@ export default {
     {name:"PERSONAL WEB PROJECTS",status:"Experimental",text:"Modern website and digital development projects.",stack:"WEB FOR PERSONAL USE",image:"https://i.ibb.co/Xf9MjZ9W/file-1798141899400.jpg",demo:"",github:""}],
   journey:[["2024","Started coding","I started coding by deploying of WA bot for users to use on my own private panel 
 At the process of deploying I learnt some things there."],["2025","First bot","So i saw a Leaked bot base on telegram and I edit to mine and it look neat  
-
 That's the bot I use to learn a lot about coding of bots 
 My first bot was NEXA X V1  (Mini bot) 
 That's how I got my first bot."],["2024/2027","NEXA X TECH","Well have created so many bots and websites that I don't publish out 
-For my personal use 
-(NEXA X BOT V1_TO_V5, I created that) 
+For my personal use (NEXA X BOT V1_TO_V5, I created that) 
 (NEXA X SPAM BOT), (QUEEN SASSY AI) etc.., and also have created 3 website for myself and  for my sister 
 Which I'm so happy at that 
 Some people call me "vibe coder" (before) which I'm not again
