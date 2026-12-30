@@ -1,6 +1,6 @@
 // Edit this file only. Keep each "text" on ONE line.
 export default {
-  name:"Saleem", brand:"MR DIOR CYBER", sub:"NEXA X TECH", photo:"",
+  name:"Saleem", brand:"MR DIOR CYBER", sub:"NEXA X TECH", photo:"https://i.ibb.co/SXkmdbbG/file-1798593792153.jpg",
   tagline:"Turning Ideas Into Intelligent Digital Experiences.",
   intro:"I design and build smart bots, modern websites and automation systems that save time and get things done.",
   about:"I'm Saleem, known as MR DIOR CYBER, the Person behind NEXA X TECH. I build WhatsApp and Telegram bots, websites and AI-powered automations.  ",
@@ -21,5 +21,5 @@ export default {
     ["2024 to Now","Building NEXA X BOT AND WEB","I've built NEXA X Bot V1 to V5, QUEEN SASSY AI and 3 websites for myself and my sister. Some people used to call me a 'vibe coder', but I've grown past that. Every developer I know uses AI, and prompting it, understanding it and fixing errors with it takes real skill."],
     ["Now","Going Mobile","Learning how to take NEXA X CHAT live on the Play Store and Apple App Store."]],
   contact:{email:"nexaxsupport375@gmail.com",whatsapp:"2347066916202",telegram:"bigleem247",formEndpoint:""},
-  socials:{GitHub:"",X:"https://x.com/mrdiorcyber",TikTok:"https://www.tiktok.com/@readthatagain20"}
+  socials:{"WhatsApp Channel":"https://whatsapp.com/channel/0029VbCjK1fG8l5MP1mvJ40C","Telegram Channel":"https://t.me/Nexa_x_channel1",X:"https://x.com/mrdiorcyber",TikTok:"https://www.tiktok.com/@readthatagain20"}
 };
