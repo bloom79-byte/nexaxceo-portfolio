@@ -1,12 +1,12 @@
 import C from './config.js';
 
 // ===== EDIT HERE. Empty lists stay hidden. Use real content only. =====
-const shots = [];   // ["shot1.jpg","shot2.jpg"]
-const reviews = []; // [["Their real words","Name"]]
-const plans = [     // [title, price, [features]]
-  ["Bot Starter","Get a quote",["WhatsApp or Telegram bot","Custom commands","Setup help"]],
-  ["Website","Get a quote",["Mobile-friendly design","Contact links","Deployment"]],
-  ["Automation / AI","Get a quote",["Custom workflow","API or AI integration","Support"]]
+const shots = [];   // ["https://i.ibb.co/SXkmdbbG/file-1798593792153.jpg","shot2.jpg"]
+const reviews = []; // [["i really loves all saleem projects","dev micheal"]]
+const plans = [     // [title, label, [features]]
+  ["🤖 Smart Bot Launch","Price on request",["A WhatsApp or Telegram bot built around your needs","Custom commands and interactive menus","Automatic replies","Guided setup so you can start confidently"]],
+  ["🌐 Digital Presence","Price on request",["A sleek website that looks sharp on every screen","Smooth animations and a modern design","Direct WhatsApp and social links","Deployed online and ready to share"]],
+  ["⚡ AI & Automation","Price on request",["Workflows that handle repetitive tasks","AI features tailored to your idea","Connections to the APIs you need","Testing and support at launch"]]
 ];
 // =====================================================================
 
@@ -34,7 +34,7 @@ const add = (id, title, body) => contact.insertAdjacentHTML('beforebegin', `<sec
 
 if (shots.length) add('screens', 'Bots in action', `<div class="strip">${shots.map(s => `<img src="${s}" alt="Bot screenshot" loading="lazy">`).join('')}</div>`);
 if (reviews.length) add('reviews', 'What users say', `<div class="grid">${reviews.map(([t, n]) => `<div class="card"><p>“${t}”</p><h3>${n}</h3></div>`).join('')}</div>`);
-add('pricing', 'Hire me', `<div class="grid">${plans.map(([t, p, f]) => `<div class="card plan"><h3>${t}</h3><div class="price">${p}</div>${f.map(x => `<p>✓ ${x}</p>`).join('')}<a class="btn" target="_blank" rel="noopener" href="${wa ? `https://wa.me/${wa}?text=${encodeURIComponent('Hi Saleem, I am interested in: ' + t)}` : '#contact'}">Hire me</a></div>`).join('')}</div>`);
+add('pricing', 'Hire me', `<div class="grid">${plans.map(([t, p, f]) => `<div class="card plan"><h3>${t}</h3><div class="price">${p}</div>${f.map(x => `<p>✓ ${x}</p>`).join('')}<a class="btn" target="_blank" rel="noopener" href="https://wa.me/${wa}?text=${encodeURIComponent('Hi Saleem, what is the price for: ' + t + '?')}">WhatsApp me</a> <a class="btn ghost" target="_blank" rel="noopener" href="https://t.me/${C.contact.telegram}">Telegram me</a></div>`).join('')}</div>`);
 
 const words = C.roles.join(' ✦ ') + ' ✦ ';
 document.querySelector('#home').insertAdjacentHTML('afterend', `<div class="marquee" aria-hidden="true"><div>${words}${words}</div></div>`);
