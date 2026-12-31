@@ -4,9 +4,9 @@ import C from './config.js';
 const shots = ["https://i.ibb.co/SXkmdbbG/file-1798593792153.jpg"];
 const reviews = [["I really love all of Saleem's projects","Dev Micheal"]];
 const plans = [     // [title, label, [features]]
-  ["🤖 Smart Bot Launch","Price on request",["A WhatsApp or Telegram bot built around your needs","Custom commands and interactive menus","Automatic replies","Guided setup so you can start confidently"]],
-  ["🌐 Digital Presence","Price on request",["A sleek website that looks sharp on every screen","Smooth animations and a modern design","Direct WhatsApp and social links","Deployed online and ready to share"]],
-  ["⚡ AI & Automation","Price on request",["Workflows that handle repetitive tasks","AI features tailored to your idea","Connections to the APIs you need","Testing and support at launch"]]
+  ["Smart Bot Launch","Price on request",["A WhatsApp or Telegram bot built around your needs","Custom commands and interactive menus","Automatic replies","Guided setup so you can start confidently"]],
+  ["Digital Presence","Price on request",["A sleek website that looks sharp on every screen","Smooth animations and a modern design","Direct WhatsApp and social links","Deployed online and ready to share"]],
+  ["AI & Automation","Price on request",["Workflows that handle repetitive tasks","AI features tailored to your idea","Connections to the APIs you need","Testing and support at launch"]]
 ];
 // =====================================================================
 
