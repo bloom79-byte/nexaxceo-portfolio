@@ -2,9 +2,9 @@ import C from './config.js';
 const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
 const calm=matchMedia('(prefers-reduced-motion: reduce)').matches,fine=matchMedia('(pointer:fine)').matches;
 const toast=m=>{const t=$('#toast');t.textContent=m;t.className='on';clearTimeout(t.h);t.h=setTimeout(()=>t.className='',3500)};
-const link=(label,url)=>url?`<a href="${url}" target="_blank" rel="noopener">${label}</a>`:`<span class="off">${label}: coming soon</span>`;
+const link=(label,url)=>url?`<a href="${url}" target="_blank" rel="noopener">${label}</a>`:'';
 $$('[data-t]').forEach(e=>e.textContent=C[e.dataset.t]);
-$$('header nav,footer nav').forEach(n=>n.innerHTML=['Home','About','Skills','Services','Projects','Experience','Contact'].map(x=>`<a href="#${x.toLowerCase()}">${x}</a>`).join(''));
+$$('header nav,footer nav').forEach(n=>n.innerHTML=['Home','About','Skills','Services','Projects','Experience','Contact'].map(x=>`<a href="#${x.toLowerCase()}">${x}</a>`).join('')+'<a href="#pricing">Hire me</a>');
 $$('.social').forEach(e=>e.innerHTML=Object.entries(C.socials).map(([k,v])=>link(k,v)).join(''));
 if(C.photo)$('#visual b').outerHTML=`<img src="${C.photo}" alt="">`;
 $('#stats').innerHTML=C.stats.map(([n,l])=>`<div class="card"><h3>${n}</h3><p>${l}</p></div>`).join('');
@@ -15,7 +15,7 @@ filters($('#sf'),Object.keys(C.skills),k=>$('#sk').innerHTML=Object.entries(C.sk
 filters($('#pf'),['Completed','In Development','Experimental'],k=>{
 $('#pr').innerHTML=C.projects.map((p,i)=>k==='All'||p.status===k?`<article class="card tilt">${p.image?`<img class="art" src="${p.image}" alt="${p.name}">`:`<div class="art">${p.name.split(' ').map(w=>w[0]).join('')}</div>`}<span class="tag">${p.status}</span><h3>${p.name}</h3><p>${p.text}</p><p>${p.stack}</p><div class="links"><button data-i="${i}">View details</button>${link('Live demo',p.demo)}${link('GitHub',p.github)}</div></article>`:'').join('')||'<p>No projects with this status yet.</p>';tilt()});
 function tilt(){if(calm||!fine)return;$$('.tilt').forEach(c=>{c.onmousemove=e=>{const r=c.getBoundingClientRect();c.style.transform=`perspective(700px) rotateY(${(e.clientX-r.x)/r.width*8-4}deg) rotateX(${4-(e.clientY-r.y)/r.height*8}deg)`};c.onmouseleave=()=>c.style.transform=''})}
-$('#pr').onclick=e=>{const p=C.projects[e.target.dataset.i];if(!p)return;const m=$('#modal');m.innerHTML=`<h3>${p.name}</h3><p>${p.status}</p><p>${p.text}</p><p>${p.stack}</p><form method="dialog" style="all:unset"><button>Close</button></form>`;m.showModal()};
+$('#pr').onclick=e=>{const p=C.projects[e.target.dataset.i];if(!p)return;const m=$('#modal');m.innerHTML=`<h3>${p.name}</h3><p>${p.status}</p><p>${p.text}</p><p>${p.stack}</p><div class="links">${link('Live demo',p.demo)}${link('GitHub',p.github)}</div><form method="dialog" style="all:unset"><button>Close</button></form>`;m.showModal()};
 const {email,whatsapp,telegram,formEndpoint}=C.contact;
 $('#direct').innerHTML=link('WhatsApp',whatsapp&&`https://wa.me/${whatsapp}`)+link('Telegram',telegram&&`https://t.me/${telegram}`)+(email?`<a href="mailto:${email}">${email}</a><button id="copy">Copy email</button>`:link('Email',''));
 if(email)$('#copy').onclick=()=>navigator.clipboard.writeText(email).then(()=>toast('Email copied'),()=>toast('Copy failed. Select the address instead.'));
